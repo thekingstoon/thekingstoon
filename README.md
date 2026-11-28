@@ -1,19 +1,27 @@
-# TheKings Toons 👑
+<p align="center">
+  <a href="https://www.youtube.com/@thekingstoons">
+    <img src="studio-sunrise-banner.jpg" alt="TheKings Toons — Original 3D Animated Films" width="100%">
+  </a>
+</p>
 
-**Original 3D animated films** — built programmatically in real-time WebGL2 & WebAudio.
+<h1 align="center">TheKings Toons</h1>
 
-<p>
-  <a href="https://www.youtube.com/@thekingstoons"><strong>📺 YouTube (@thekingstoons)</strong></a> ·
-  <a href="https://x.com/thekingstoons"><strong>🐦 X (@thekingstoons)</strong></a> ·
-  <a href="https://www.tiktok.com/@thekingstoons"><strong>🎵 TikTok (@thekingstoons)</strong></a>
+<p align="center">
+  <strong>Original 3D Animated Films · Home of <em>MANTHER – The Monkey Who Became a Panther</em></strong><br>
+  <a href="https://www.youtube.com/@thekingstoons">YouTube (@thekingstoons)</a> ·
+  <a href="https://thekingstoon.github.io/manther/">Interactive 3D Film Showcase</a> ·
+  <a href="https://x.com/thekingstoons">X (@thekingstoons)</a> ·
+  <a href="https://www.tiktok.com/@thekingstoons">TikTok (@thekingstoons)</a>
 </p>
 
 ---
 
-### 🎬 Featured Open-Code Release: [**MANTHER**](https://github.com/thekingstoon/manther)
+### Featured Release — [MANTHER (`thekingstoon/manther`)](https://github.com/thekingstoon/manther)
 
-[![MANTHER](https://raw.githubusercontent.com/thekingstoon/manther/main/assets/manther-thumbnail-1920x1080.jpg)](https://github.com/thekingstoon/manther)
+> *"Everyone's good at falling. The trick is what you do after."*
 
-- **[Source Repository (`thekingstoon/manther`)](https://github.com/thekingstoon/manther)** — Complete 21-minute real-time 3D film source, procedural rigs, shaders, WebAudio synthesizer & Python/Playwright render pipeline.
-- **[Live Interactive 3D WebGL Build](https://thekingstoon.github.io/manther/manther.html)** — Watch, pause, scrub, and orbit the camera in 3D right in your browser.
-- **Licensing**: Engine & build/render code released under the **MIT License**; *Manther* story, characters, voice recordings, and **TheKings Toons™** branding are **All Rights Reserved**.
+A **21-minute original 3D animated film** running live in **WebGL2** inside one self-contained `.html` file—with procedural character rigs, continuous terrain/branch collision, HDR bloom + sumi-ink impact shaders, and synthesized WebAudio foley & score.
+
+- **Launch Interactive 3D Film & Trailer**: [https://thekingstoon.github.io/manther/](https://thekingstoon.github.io/manther/)
+- **Procedural SFX Soundboard**: [https://thekingstoon.github.io/manther/sfx-samples.html](https://thekingstoon.github.io/manther/sfx-samples.html)
+- **Licensing**: Engine, shaders, synth & build tools released under the **MIT License**; *Manther* story, characters, voices & **TheKings Toons™** brand IP **All Rights Reserved**.
